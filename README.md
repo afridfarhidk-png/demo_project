@@ -1,3 +1,4 @@
 # demo_project
-This is my  first  repository
-Author - Afrid Farhid Khan
+This is my  first  repository.
+<br>
+Author - Afrid Farhid Khan.
